@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги и цены | Пит Лейн</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <span class="logo__text">ПИТ <span class="logo__accent">ЛЕЙН</span></span>
+            </a>
+            <nav class="nav" id="mainNav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="services.html" class="nav__link active">Услуги и цены</a></li>
+                    <li><a href="login.html" class="btn btn--outline">Вход для сотрудников</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+            <button class="burger" id="burgerBtn"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <h1 class="page-title">Прайс-лист на услуги</h1>
+        
+        <div class="services-detailed-grid">
+            <!-- Блок Диагностика -->
+            <div class="service-category">
+                <h2>Диагностика</h2>
+                <table class="price-table">
+                    <tr><td>Компьютерная диагностика двигателя</td><td>1 500 ₽</td></tr>
+                    <tr><td>Диагностика ходовой части</td><td>800 ₽</td></tr>
+                    <tr><td>Проверка развал-схождения</td><td>1 200 ₽</td></tr>
+                </table>
+            </div>
+
+            <!-- Блок ТО -->
+            <div class="service-category">
+                <h2>Техническое обслуживание</h2>
+                <table class="price-table">
+                    <tr><td>Замена масла ДВС (работа)</td><td>800 ₽</td></tr>
+                    <tr><td>Замена фильтров (комплект)</td><td>400 ₽</td></tr>
+                    <tr><td>Замена тормозных колодок (ось)</td><td>1 000 ₽</td></tr>
+                </table>
+            </div>
+
+            <!-- Блок Ремонт -->
+            <div class="service-category">
+                <h2>Ремонтные работы</h2>
+                <table class="price-table">
+                    <tr><td>Капитальный ремонт ДВС</td><td>от 25 000 ₽</td></tr>
+                    <tr><td>Ремонт АКПП/МКПП</td><td>от 15 000 ₽</td></tr>
+                    <tr><td>Замена ремня ГРМ</td><td>от 4 500 ₽</td></tr>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Автосервис «Пит Лейн», г. Абакан.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход в систему | Пит Лейн</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <a href="index.html" class="logo login-logo">
+            <span class="logo__text">ПИТ <span class="logo__accent">ЛЕЙН</span></span>
+        </a>
+        <h2>Вход для сотрудников</h2>
+        <form id="loginForm" class="form">
+            <div class="form__group">
+                <label for="username">Логин</label>
+                <input type="text" id="username" class="form__input" required placeholder="admin">
+            </div>
+            <div class="form__group">
+                <label for="password">Пароль</label>
+                <input type="password" id="password" class="form__input" required placeholder="1234">
+            </div>
+            <button type="submit" class="btn btn--primary form__btn">Войти</button>
+            <p id="errorMsg" style="color: red; display: none; margin-top: 10px;">Неверный логин или пароль!</p>
+        </form>
+        <a href="index.html" class="back-link">← Вернуться на главную</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
